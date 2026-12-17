@@ -1,0 +1,33 @@
+name: مراقبة الجهات المانحة
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # كل نصف ساعة
+  workflow_dispatch:          # تشغيل يدوي من تبويب Actions
+  push:
+    paths: ["data/donors.json"]  # عند تعديلك للقائمة يدوياً
+
+permissions:
+  contents: write
+
+concurrency: monitor
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r monitor/requirements.txt
+      - name: فحص المواقع وإرسال التنبيهات
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: python monitor/monitor.py
+      - name: حفظ التحديثات
+        run: |
+          git config user.name "donors-monitor"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/donors.json
+          git diff --cached --quiet || (git commit -m "تحديث حالة الجهات المانحة [skip ci]" && git push)

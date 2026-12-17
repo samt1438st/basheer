@@ -1,0 +1,53 @@
+name: basheer
+description: بشير — أول من يبشّرك بفتح المنح للجمعيات الخيرية.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  firebase_core: ^3.8.1
+  firebase_messaging: ^15.1.6
+  http: ^1.2.2
+  shared_preferences: ^2.3.3
+  url_launcher: ^6.3.1
+  google_fonts: ^6.2.1
+  firebase_crashlytics: ^4.2.0
+  flutter_local_notifications: ^18.0.1
+  share_plus: ^10.1.4
+  add_2_calendar: ^3.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.2
+  flutter_native_splash: ^2.4.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/donors.json
+    - assets/branding/
+
+# أيقونة التطبيق: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/branding/icon.png
+  remove_alpha_ios: true
+  adaptive_icon_background: "#076656"
+  adaptive_icon_foreground: assets/branding/symbol.png
+
+# الشاشة الافتتاحية: dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#076656"
+  image: assets/branding/symbol.png
+  android_12:
+    color: "#076656"
+    image: assets/branding/symbol.png

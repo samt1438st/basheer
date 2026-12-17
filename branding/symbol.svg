@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B8F7A"/><stop offset=".55" stop-color="#076656"/><stop offset="1" stop-color="#033D36"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#3FE0B5" stop-opacity=".35"/><stop offset="1" stop-color="#3FE0B5" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDF7EE"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD873"/><stop offset="1" stop-color="#F2A93B"/></linearGradient>
+  <linearGradient id="leaf" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7CF0C4"/><stop offset="1" stop-color="#C8FFE6"/></linearGradient>
+  <linearGradient id="leaf2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#5EE3B2"/><stop offset="1" stop-color="#B8FFE0"/></linearGradient>
+</defs>
+<g transform="translate(512 512) scale(.62) translate(-512 -470)">  <!-- موجات البشارة -->
+  <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-width="30">
+    <path d="M250 420 Q205 500 250 580"/>
+    <path d="M180 375 Q115 500 180 625" stroke="#8FF3CF" opacity=".45"/>
+    <path d="M774 420 Q819 500 774 580"/>
+    <path d="M844 375 Q909 500 844 625" stroke="#8FF3CF" opacity=".45"/>
+  </g>
+  <!-- الورقتان -->
+  <path d="M512 318 C512 280 512 255 512 236" stroke="#E8FFF6" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <path d="M506 262 C470 250 425 205 430 150 C485 150 520 200 506 262 Z" fill="url(#leaf)"/>
+  <path d="M518 250 C540 185 600 140 668 150 C668 215 600 262 518 250 Z" fill="url(#leaf2)"/>
+  <!-- الجرس -->
+  <path d="M512 300 C405 300 338 382 338 492 L338 598 C338 628 322 648 300 668 C286 681 294 700 314 700 L710 700 C730 700 738 681 724 668 C702 648 686 628 686 598 L686 492 C686 382 619 300 512 300 Z" fill="url(#bell)"/>
+  <path d="M400 500 C400 430 440 378 500 366" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <circle cx="512" cy="752" r="48" fill="url(#gold)"/></g>
+</svg>

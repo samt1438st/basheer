@@ -1,0 +1,796 @@
+{
+  "updated_at": "2026-12-16T00:00:00Z",
+  "sectors": [
+    {
+      "id": "education",
+      "name": "التعليم"
+    },
+    {
+      "id": "health",
+      "name": "الصحة"
+    },
+    {
+      "id": "social",
+      "name": "الأسرة والرعاية الاجتماعية"
+    },
+    {
+      "id": "orphans",
+      "name": "الأيتام"
+    },
+    {
+      "id": "disability",
+      "name": "ذوو الإعاقة"
+    },
+    {
+      "id": "dawah",
+      "name": "الدعوة والمساجد"
+    },
+    {
+      "id": "development",
+      "name": "التنمية والتمكين"
+    },
+    {
+      "id": "youth",
+      "name": "الشباب والتطوع"
+    },
+    {
+      "id": "relief",
+      "name": "الإغاثة والإسكان"
+    }
+  ],
+  "regions": [
+    "الرياض",
+    "مكة المكرمة",
+    "المدينة المنورة",
+    "القصيم",
+    "المنطقة الشرقية",
+    "عسير",
+    "تبوك",
+    "حائل",
+    "الحدود الشمالية",
+    "جازان",
+    "نجران",
+    "الباحة",
+    "الجوف"
+  ],
+  "aggregators": [
+    {
+      "name": "مداد — إعلانات الجهات المانحة",
+      "url": "https://medad.org.sa/don/"
+    },
+    {
+      "name": "المناسب — إعلانات الجهات المانحة",
+      "url": "https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112"
+    },
+    {
+      "name": "جزيل — فرص المنح",
+      "url": "https://jazeel.net.sa/grants"
+    },
+    {
+      "name": "روزنامة النخبة — المنح",
+      "url": "https://rznamnukhba.org/scholarships"
+    }
+  ],
+  "donors": [
+    {
+      "id": "kkf",
+      "name": "مؤسسة الملك خالد الخيرية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "الرياض – جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تقدم منحاً للجمعيات والمنظمات غير الربحية ضمن برامج الاستثمار الاجتماعي والتمكين التنموي.",
+      "fields": [
+        "التنمية الاجتماعية",
+        "التمكين",
+        "بناء القدرات"
+      ],
+      "sectors": [
+        "development",
+        "social"
+      ],
+      "aliases": [
+        "الملك خالد الخيرية"
+      ],
+      "website": "https://kkf.org.sa",
+      "apply_url": "https://kkf.org.sa",
+      "watch_url": "https://kkf.org.sa",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rajhi_sulaiman",
+      "name": "مؤسسة سليمان بن عبدالعزيز الراجحي الخيرية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "الرياض – جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تدعم مشاريع الجمعيات في مجالات التعليم والمجال الاجتماعي والصحي والدعوي وعمارة المساجد.",
+      "fields": [
+        "التعليم",
+        "الاجتماعي",
+        "الصحي",
+        "المساجد"
+      ],
+      "sectors": [
+        "education",
+        "social",
+        "health",
+        "dawah"
+      ],
+      "aliases": [
+        "سليمان الراجحي"
+      ],
+      "website": "https://rf.org.sa",
+      "apply_url": "https://rf.org.sa/en/rf-grants",
+      "watch_url": "https://rf.org.sa",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "alanood",
+      "name": "مؤسسة الأميرة العنود الخيرية",
+      "category": "مؤسسة وقفية مانحة",
+      "region": "الرياض – جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "مؤسسة وقفية مانحة تركز على التمكين والتطوع وبناء الشراكات.",
+      "fields": [
+        "التمكين",
+        "التطوع",
+        "الشباب"
+      ],
+      "sectors": [
+        "development",
+        "youth"
+      ],
+      "aliases": [
+        "العنود"
+      ],
+      "website": "https://www.alanood.org.sa",
+      "apply_url": "https://www.alanood.org.sa",
+      "watch_url": "https://www.alanood.org.sa",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "alwaleed",
+      "name": "مؤسسة الوليد للإنسانية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "داخل المملكة وخارجها",
+      "regions": [
+        "all"
+      ],
+      "description": "تدعم برامج تنمية المجتمعات وتمكين المرأة والشباب والإغاثة.",
+      "fields": [
+        "تنمية المجتمع",
+        "تمكين المرأة",
+        "الإغاثة"
+      ],
+      "sectors": [
+        "development",
+        "relief"
+      ],
+      "aliases": [
+        "الوليد للإنسانية"
+      ],
+      "website": "https://www.alwaleedphilanthropies.org",
+      "apply_url": "https://www.alwaleedphilanthropies.org",
+      "watch_url": "https://www.alwaleedphilanthropies.org",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "sultan",
+      "name": "مؤسسة سلطان بن عبدالعزيز آل سعود الخيرية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "الرياض – جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تعنى بالرعاية الصحية والتأهيل وذوي الإعاقة والتعليم.",
+      "fields": [
+        "الصحة",
+        "التأهيل",
+        "ذوو الإعاقة"
+      ],
+      "sectors": [
+        "health",
+        "disability",
+        "education"
+      ],
+      "aliases": [
+        "سلطان بن عبدالعزيز"
+      ],
+      "website": "https://www.sultanfoundation.org",
+      "apply_url": "https://www.sultanfoundation.org",
+      "watch_url": "https://www.sultanfoundation.org",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "othaim",
+      "name": "مؤسسة عبدالله العثيم وأولاده الخيرية",
+      "category": "مؤسسة عائلية مانحة",
+      "region": "الرياض – جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "مؤسسة عائلية تدعم برامج الجمعيات الأهلية والمشاريع التنموية.",
+      "fields": [
+        "التنمية الاجتماعية",
+        "الأسرة"
+      ],
+      "sectors": [
+        "social",
+        "development"
+      ],
+      "aliases": [
+        "العثيم"
+      ],
+      "website": "https://www.othaimfoundation.org",
+      "apply_url": "https://www.othaimfoundation.org",
+      "watch_url": "https://www.othaimfoundation.org",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "ncnp",
+      "name": "المركز الوطني لتنمية القطاع غير الربحي",
+      "category": "جهة حكومية داعمة",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "يطرح برامج دعم وتمكين للجمعيات والمؤسسات الأهلية المسجلة.",
+      "fields": [
+        "دعم تشغيلي",
+        "تمكين الجمعيات",
+        "مبادرات"
+      ],
+      "sectors": [
+        "development"
+      ],
+      "aliases": [
+        "المركز الوطني لتنمية القطاع غير الربحي"
+      ],
+      "website": "https://ncnp.gov.sa",
+      "apply_url": "https://ncnp.gov.sa",
+      "watch_url": "https://ncnp.gov.sa",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "ehsan",
+      "name": "المنصة الوطنية للعمل الخيري (إحسان)",
+      "category": "منصة وطنية",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "منصة تبرعات وطنية تطرح فرص تمويل لمشاريع الجهات الخيرية المسجلة.",
+      "fields": [
+        "تبرعات",
+        "مشاريع خيرية"
+      ],
+      "sectors": [
+        "social",
+        "relief",
+        "health"
+      ],
+      "aliases": [
+        "منصة إحسان"
+      ],
+      "website": "https://ehsan.sa",
+      "apply_url": "https://ehsan.sa",
+      "watch_url": "https://ehsan.sa",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "misk",
+      "name": "مؤسسة محمد بن سلمان (مسك)",
+      "category": "مؤسسة أهلية",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "برامج ومنح لدعم الشباب وريادة الأعمال والمبادرات المجتمعية.",
+      "fields": [
+        "الشباب",
+        "الريادة",
+        "المبادرات"
+      ],
+      "sectors": [
+        "youth",
+        "development"
+      ],
+      "aliases": [
+        "مؤسسة مسك"
+      ],
+      "website": "https://misk.org.sa",
+      "apply_url": "https://misk.org.sa",
+      "watch_url": "https://misk.org.sa",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "asf",
+      "name": "صندوق دعم الجمعيات",
+      "category": "جهة حكومية مانحة",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "الذراع المالي للقطاع غير الربحي، يطرح منح دعم التأسيس والمصروفات التشغيلية والبرامج عبر منصة المنح الخاصة به.",
+      "fields": [
+        "دعم التأسيس",
+        "المصروفات التشغيلية",
+        "البرامج"
+      ],
+      "sectors": [
+        "development",
+        "social"
+      ],
+      "aliases": [
+        "صندوق دعم الجمعيات"
+      ],
+      "website": "https://asf.gov.sa",
+      "apply_url": "https://asf.gov.sa/ar/services/regular-grant-products/3",
+      "watch_url": "https://asf.gov.sa/ar/services/regular-grant-products/3",
+      "requirements": [
+        "مضى على ترخيص الجمعية سنة على الأقل ولا يزيد عن 10 سنوات",
+        "مساهمة ذاتية لا تقل عن 20% من تكلفة البرنامج",
+        "ألا تتجاوز التكاليف التشغيلية 35% من تكلفة البرنامج",
+        "يُمنح للجمعية مرة واحدة في السنة",
+        "حساب الجمعية مفعّل على منصة المنح"
+      ],
+      "usual_months": [
+        5
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "jch",
+      "name": "مؤسسة آل الجميح الخيرية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "الرياض – جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تستقبل طلبات المنح على فترات عبر بوابتها الإلكترونية، وتتركز منحها على الأوقاف والتعليم والصحة والرعاية المجتمعية وخدمة المجتمع.",
+      "fields": [
+        "الأوقاف",
+        "التعليم",
+        "الصحة",
+        "الرعاية المجتمعية"
+      ],
+      "sectors": [
+        "education",
+        "health",
+        "social"
+      ],
+      "aliases": [
+        "آل الجميح"
+      ],
+      "website": "https://jch.org.sa",
+      "apply_url": "https://jch.org.sa",
+      "watch_url": "https://jch.org.sa",
+      "requirements": [],
+      "usual_months": [
+        1
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "ajch",
+      "name": "مؤسسة عبدالعزيز بن عبدالله الجميح الخيرية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "الرياض – جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تقدم منحاً للمشاريع المجتمعية عبر بوابة منح إلكترونية بمسارات ومعايير معلنة.",
+      "fields": [
+        "المشاريع المجتمعية"
+      ],
+      "sectors": [
+        "social",
+        "development"
+      ],
+      "aliases": [
+        "عبدالعزيز بن عبدالله الجميح",
+        "عبدالعزيز الجميح"
+      ],
+      "website": "https://ajch.org.sa",
+      "apply_url": "https://ajch.org.sa",
+      "watch_url": "https://ajch.org.sa",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "aic",
+      "name": "مؤسسة عبداللطيف العيسى الخيرية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تفتح بوابة المنح (رائد) لفترات قصيرة قد لا تتجاوز أسبوعين، فالتنبيه المبكر هنا فارق.",
+      "fields": [
+        "منح المشاريع"
+      ],
+      "sectors": [
+        "social",
+        "development"
+      ],
+      "aliases": [
+        "العيسى الخيرية",
+        "عبداللطيف العيسى"
+      ],
+      "website": "https://fund.aic.org.sa",
+      "apply_url": "https://fund.aic.org.sa",
+      "watch_url": "https://fund.aic.org.sa",
+      "requirements": [],
+      "usual_months": [
+        1,
+        11
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "alojaimi",
+      "name": "مؤسسة عبدالعزيز ومحمد العجيمي وعائلتهما الخيرية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "حائل",
+      "regions": [
+        "حائل"
+      ],
+      "description": "تطرح بالشراكة مع صندوق دعم الجمعيات صندوقاً لمنح جمعيات منطقة حائل.",
+      "fields": [
+        "صندوق جمعيات حائل"
+      ],
+      "sectors": [
+        "social",
+        "development"
+      ],
+      "aliases": [
+        "العجيمي"
+      ],
+      "website": "https://alojaimi.org",
+      "apply_url": "https://alojaimi.org",
+      "watch_url": "https://alojaimi.org",
+      "requirements": [],
+      "usual_months": [
+        7
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "obeikan",
+      "name": "مؤسسة عبدالرحمن العبيكان الخيرية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "الرياض – جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تستقبل مبادرات الجهات الخيرية ضمن برامج المنح في مجالات اختصاصها.",
+      "fields": [
+        "برامج المنح"
+      ],
+      "sectors": [
+        "social",
+        "development"
+      ],
+      "aliases": [
+        "العبيكان"
+      ],
+      "website": "https://www.obeikan.org.sa",
+      "apply_url": "https://www.obeikan.org.sa",
+      "watch_url": "https://www.obeikan.org.sa",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "abanumay",
+      "name": "مؤسسة سليمان أبانمي الأهلية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "الرياض – جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تطرح منحاً للجمعيات في مجالات التعليم والقرآن الكريم والدعوة والمساجد.",
+      "fields": [
+        "التعليم",
+        "القرآن الكريم",
+        "الدعوة",
+        "المساجد"
+      ],
+      "sectors": [
+        "dawah",
+        "education"
+      ],
+      "aliases": [
+        "أبانمي"
+      ],
+      "website": "https://www.abanumay.sa",
+      "apply_url": "https://www.abanumay.sa",
+      "watch_url": "https://www.abanumay.sa",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "awqaf",
+      "name": "الهيئة العامة للأوقاف — برنامج استدامة وتمكين",
+      "category": "جهة حكومية",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "برنامج منح للجهات غير الربحية بمسارات الاستدامة والتمكين والتكامل، بالشراكة مع وزارة الموارد البشرية والتنمية الاجتماعية.",
+      "fields": [
+        "الاستدامة المالية",
+        "التمكين",
+        "التكامل"
+      ],
+      "sectors": [
+        "development"
+      ],
+      "aliases": [
+        "الهيئة العامة للأوقاف",
+        "استدامة وتمكين"
+      ],
+      "website": "https://www.awqaf.gov.sa",
+      "apply_url": "https://www.hrsd.gov.sa/ministry-services/services/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%88%D8%AA%D9%85%D9%83%D9%8A%D9%86",
+      "watch_url": "https://www.hrsd.gov.sa/ministry-services/services/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%88%D8%AA%D9%85%D9%83%D9%8A%D9%86",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rajhi_abdullah",
+      "name": "مؤسسة عبدالله بن عبدالعزيز الراجحي الخيرية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "من أبرز المانحين، تستقبل طلبات المنح عبر بوابة إلكترونية سنوياً.",
+      "fields": [],
+      "sectors": [
+        "social",
+        "education",
+        "development"
+      ],
+      "aliases": [
+        "عبدالله الراجحي",
+        "عبدالله بن عبدالعزيز الراجحي"
+      ],
+      "website": "",
+      "apply_url": "",
+      "watch_url": "",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "saedan",
+      "name": "أوقاف إبراهيم بن سعيدان",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تستقبل طلبات المنح على فترات، وتعطي الأولوية للجمعيات الصغيرة في المحافظات والقرى.",
+      "fields": [],
+      "sectors": [
+        "development",
+        "social"
+      ],
+      "aliases": [
+        "ابن سعيدان",
+        "بن سعيدان"
+      ],
+      "website": "",
+      "apply_url": "",
+      "watch_url": "",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "dhuwayan",
+      "name": "مؤسسة الضحيان الخيرية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تعلن فترات للتسجيل وتقديم طلبات المنح للجمعيات.",
+      "fields": [],
+      "sectors": [
+        "social",
+        "development"
+      ],
+      "aliases": [
+        "الضحيان"
+      ],
+      "website": "",
+      "apply_url": "",
+      "watch_url": "",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "hamran",
+      "name": "مؤسسة علي بن حسين بن حمران الأهلية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "برنامج منح يدعم المجالات المؤسسية والشرعية والاجتماعية.",
+      "fields": [],
+      "sectors": [
+        "development",
+        "dawah",
+        "social"
+      ],
+      "aliases": [
+        "بن حمران"
+      ],
+      "website": "",
+      "apply_url": "",
+      "watch_url": "",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "talal",
+      "name": "مؤسسة طلال الخيرية",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تفتح جولات منح للجمعيات الخيرية المرخصة لدعم صحة وتعليم وإسكان الأمهات والأطفال، وقد تكون فترة التقديم أياماً معدودة.",
+      "fields": [],
+      "sectors": [
+        "health",
+        "education",
+        "relief"
+      ],
+      "aliases": [
+        "طلال الخيرية"
+      ],
+      "website": "",
+      "apply_url": "",
+      "watch_url": "",
+      "requirements": [],
+      "usual_months": [
+        5
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "health_waqf",
+      "name": "صندوق الوقف الصحي",
+      "category": "صندوق وقفي",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "برنامج منح سنوي للجمعيات الصحية الأهلية: صحة المناطق الطرفية، والرعاية المنزلية، والصحة النفسية، ونمط الحياة، والكشف المبكر.",
+      "fields": [],
+      "sectors": [
+        "health"
+      ],
+      "aliases": [
+        "الوقف الصحي"
+      ],
+      "website": "",
+      "apply_url": "",
+      "watch_url": "",
+      "requirements": [
+        "ترخيص ساري من الجهات المختصة",
+        "توافق المشروع مع مجالات المنح المعلنة",
+        "نتائج واضحة وقابلة للقياس"
+      ],
+      "usual_months": [
+        1,
+        6
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "anqari",
+      "name": "مؤسسة إبراهيم العنقري",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تطرح دورات منح للجمعيات تُعلن مواعيدها عبر منصات المنح.",
+      "fields": [],
+      "sectors": [
+        "social",
+        "development"
+      ],
+      "aliases": [
+        "العنقري"
+      ],
+      "website": "",
+      "apply_url": "",
+      "watch_url": "",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "jafali",
+      "name": "مؤسسة سامي علي الجفالي",
+      "category": "مؤسسة أهلية مانحة",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "تطرح دورات منح للجمعيات تُعلن مواعيدها عبر منصات المنح.",
+      "fields": [],
+      "sectors": [
+        "social",
+        "development"
+      ],
+      "aliases": [
+        "الجفالي"
+      ],
+      "website": "",
+      "apply_url": "",
+      "watch_url": "",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    },
+    {
+      "id": "ibrahim_salim",
+      "name": "وقف إبراهيم سليم",
+      "category": "وقف مانح",
+      "region": "جميع المناطق",
+      "regions": [
+        "all"
+      ],
+      "description": "يستقبل تسجيل الجمعيات في منصة المنح الخاصة به استعداداً لدوراته السنوية.",
+      "fields": [],
+      "sectors": [
+        "social",
+        "development"
+      ],
+      "aliases": [
+        "إبراهيم سليم"
+      ],
+      "website": "",
+      "apply_url": "",
+      "watch_url": "",
+      "requirements": [],
+      "usual_months": [],
+      "status": "unknown"
+    }
+  ],
+  "history": []
+}
