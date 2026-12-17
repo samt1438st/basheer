@@ -55,10 +55,6 @@
   ],
   "aggregators": [
     {
-      "name": "مداد — إعلانات الجهات المانحة",
-      "url": "https://medad.org.sa/don/"
-    },
-    {
       "name": "المناسب — إعلانات الجهات المانحة",
       "url": "https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112"
     },
@@ -259,15 +255,15 @@
         "development"
       ],
       "aliases": [
-        "العثيم"
+        "العثيم",
+        "مؤسسة العثيم الخيرية",
+        "مؤسسة عبدالله العثيم"
       ],
-      "website": "https://www.othaimfoundation.org",
-      "apply_url": "https://www.othaimfoundation.org",
-      "watch_url": "https://www.othaimfoundation.org",
+      "website": "",
+      "apply_url": "",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown",
-      "check_error": "HTTPSConnectionPool(host='www.othaimfoundation.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.othaimfoundation.org', port=443): Failed to r"
+      "status": "unknown"
     },
     {
       "id": "ncnp",
@@ -624,12 +620,11 @@
         "استدامة وتمكين"
       ],
       "website": "https://www.awqaf.gov.sa",
-      "apply_url": "https://www.hrsd.gov.sa/ministry-services/services/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%88%D8%AA%D9%85%D9%83%D9%8A%D9%86",
-      "watch_url": "https://www.hrsd.gov.sa/ministry-services/services/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%88%D8%AA%D9%85%D9%83%D9%8A%D9%86",
+      "apply_url": "https://www.awqaf.gov.sa",
+      "watch_url": "https://www.awqaf.gov.sa",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown",
-      "check_error": "404 Client Error: Not Found for url: https://www.hrsd.gov.sa/ministry-services/services/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%88%D8%AA%D9%85%D9%83%D9%8A%D"
+      "status": "unknown"
     },
     {
       "id": "rajhi_abdullah",

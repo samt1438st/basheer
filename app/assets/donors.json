@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-17T07:27:02+00:00",
   "sectors": [
     {
       "id": "education",
@@ -55,10 +55,6 @@
   ],
   "aggregators": [
     {
-      "name": "مداد — إعلانات الجهات المانحة",
-      "url": "https://medad.org.sa/don/"
-    },
-    {
       "name": "المناسب — إعلانات الجهات المانحة",
       "url": "https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112"
     },
@@ -98,7 +94,12 @@
       "watch_url": "https://kkf.org.sa",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "rajhi_sulaiman",
@@ -129,7 +130,12 @@
       "watch_url": "https://rf.org.sa",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "alanood",
@@ -157,7 +163,12 @@
       "watch_url": "https://www.alanood.org.sa",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "alwaleed",
@@ -185,7 +196,12 @@
       "watch_url": "https://www.alwaleedphilanthropies.org",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "sultan",
@@ -214,7 +230,12 @@
       "watch_url": "https://www.sultanfoundation.org",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "othaim",
@@ -234,11 +255,12 @@
         "development"
       ],
       "aliases": [
-        "العثيم"
+        "العثيم",
+        "مؤسسة العثيم الخيرية",
+        "مؤسسة عبدالله العثيم"
       ],
-      "website": "https://www.othaimfoundation.org",
-      "apply_url": "https://www.othaimfoundation.org",
-      "watch_url": "https://www.othaimfoundation.org",
+      "website": "",
+      "apply_url": "",
       "requirements": [],
       "usual_months": [],
       "status": "unknown"
@@ -268,7 +290,12 @@
       "watch_url": "https://ncnp.gov.sa",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "ehsan",
@@ -296,7 +323,8 @@
       "watch_url": "https://ehsan.sa",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "check_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "id": "misk",
@@ -324,7 +352,12 @@
       "watch_url": "https://misk.org.sa",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "asf",
@@ -360,7 +393,12 @@
       "usual_months": [
         5
       ],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "jch",
@@ -392,7 +430,8 @@
       "usual_months": [
         1
       ],
-      "status": "unknown"
+      "status": "unknown",
+      "check_error": "403 Client Error: Forbidden for url: https://jch.org.sa/"
     },
     {
       "id": "ajch",
@@ -419,7 +458,12 @@
       "watch_url": "https://ajch.org.sa",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "aic",
@@ -449,7 +493,14 @@
         1,
         11
       ],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [
+        "سجل الآن#1"
+      ],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "alojaimi",
@@ -477,7 +528,12 @@
       "usual_months": [
         7
       ],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "obeikan",
@@ -503,7 +559,8 @@
       "watch_url": "https://www.obeikan.org.sa",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "check_error": "403 Client Error: Forbidden for url: https://www.obeikan.org.sa/"
     },
     {
       "id": "abanumay",
@@ -532,7 +589,14 @@
       "watch_url": "https://www.abanumay.sa",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [
+        "agg0|بدء استقبال#1"
+      ],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "awqaf",
@@ -556,8 +620,8 @@
         "استدامة وتمكين"
       ],
       "website": "https://www.awqaf.gov.sa",
-      "apply_url": "https://www.hrsd.gov.sa/ministry-services/services/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%88%D8%AA%D9%85%D9%83%D9%8A%D9%86",
-      "watch_url": "https://www.hrsd.gov.sa/ministry-services/services/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%88%D8%AA%D9%85%D9%83%D9%8A%D9%86",
+      "apply_url": "https://www.awqaf.gov.sa",
+      "watch_url": "https://www.awqaf.gov.sa",
       "requirements": [],
       "usual_months": [],
       "status": "unknown"
@@ -586,7 +650,11 @@
       "watch_url": "",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "notified_status": "unknown"
     },
     {
       "id": "saedan",
@@ -611,7 +679,11 @@
       "watch_url": "",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "notified_status": "unknown"
     },
     {
       "id": "dhuwayan",
@@ -635,7 +707,11 @@
       "watch_url": "",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "notified_status": "unknown"
     },
     {
       "id": "hamran",
@@ -660,7 +736,15 @@
       "watch_url": "",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [
+        "agg0|استقبال طلبات#1",
+        "agg1|استقبال طلبات#1"
+      ],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     },
     {
       "id": "talal",
@@ -687,7 +771,11 @@
       "usual_months": [
         5
       ],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "notified_status": "unknown"
     },
     {
       "id": "health_waqf",
@@ -717,7 +805,11 @@
         1,
         6
       ],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "notified_status": "unknown"
     },
     {
       "id": "anqari",
@@ -741,7 +833,11 @@
       "watch_url": "",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "notified_status": "unknown"
     },
     {
       "id": "jafali",
@@ -765,7 +861,11 @@
       "watch_url": "",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "notified_status": "unknown"
     },
     {
       "id": "ibrahim_salim",
@@ -789,8 +889,19 @@
       "watch_url": "",
       "requirements": [],
       "usual_months": [],
-      "status": "unknown"
+      "status": "unknown",
+      "baseline": [
+        "agg1|فتح باب التقديم#1"
+      ],
+      "seen": [],
+      "last_checked": "2026-12-17T07:27:02+00:00",
+      "cycles": [],
+      "notified_status": "unknown"
     }
   ],
-  "history": []
+  "history": [],
+  "aggregators_baselined": [
+    "https://jazeel.net.sa/grants",
+    "https://rznamnukhba.org/scholarships"
+  ]
 }

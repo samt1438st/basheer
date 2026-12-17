@@ -31,6 +31,7 @@ import html
 import json
 import os
 import re
+import time
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -56,11 +57,24 @@ CLOSED_PATTERNS = [
 OPEN_RE = re.compile("|".join(OPEN_PATTERNS), re.IGNORECASE)
 CLOSED_RE = re.compile("|".join(CLOSED_PATTERNS), re.IGNORECASE)
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; DonorsDirectoryBot/1.0)"}
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "ar,en;q=0.8",
+}
 
 
 def page_text(url: str) -> str:
-    r = requests.get(url, headers=HEADERS, timeout=25)
+    for attempt in range(2):  # محاولة ثانية عند انقطاع مؤقت أو خطأ خادم
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=25)
+            if r.status_code < 500:
+                break
+        except requests.ConnectionError:
+            if attempt:
+                raise
+        time.sleep(3)
     r.raise_for_status()
     r.encoding = r.apparent_encoding or "utf-8"
     t = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", r.text)
