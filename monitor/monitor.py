@@ -193,8 +193,6 @@ def main() -> int:
 
     # صفحات منصات الرصد تُجلب مرة واحدة لكل تشغيل.
     agg_texts: list[tuple[str, str]] = []
-    known_aggs = set(data.get("aggregators_baselined", []))
-    new_aggs = {a["url"] for a in data.get("aggregators", [])} - known_aggs
     for a in data.get("aggregators", []):
         try:
             agg_texts.append((a["url"], page_text(a["url"])))
@@ -221,39 +219,40 @@ def main() -> int:
                     d["check_error"] = str(e)[:200]
                     print(f"⚠️  {d['name']}: {e}")
             names = [d["name"], *d.get("aliases", [])]
-            for i, (url, atext) in enumerate(agg_texts):
+            for url, atext in agg_texts:
                 w = alias_windows(atext, names)
                 if w:
-                    sources.append((f"agg{i}", url, w))
-            own_loaded = any(sid == "own" for sid, _, _ in sources)
-            if "baseline" not in d and own and not own_loaded:
-                continue  # أول فحص والموقع لا يستجيب: ننتظر حتى يُحفظ خط الأساس من كل المصادر
-            if "baseline" not in d:
-                # أول فحص للجهة: نحفظ ما هو موجود أصلاً (حتى لو لا شيء) كخط أساس.
-                d["baseline"] = []
-                d["seen"] = []
-                first_check = True
-            else:
-                first_check = False
+                    sources.append((f"agg:{url}", url, w))
+            # كل مصدر (موقع الجهة أو منصة رصد) يُحفظ ما فيه خطاً أساسياً أول مرة يُقرأ
+            # لهذه الجهة؛ فلا نبشّر بإعلان قديم، ولا يضيع إعلان جديد في مصدر قُرئ سابقاً.
+            if "sources_seen" not in d:  # ترحيل من الصيغة السابقة
+                d["sources_seen"] = ["own"] if ("baseline" in d and own) else []
+                d["baseline"] = [k for k in d.get("baseline", []) if not k.startswith("agg")]
+                d["seen"] = [k for k in d.get("seen", []) if not k.startswith("agg")]
+            sources_seen = set(d["sources_seen"])
+            d.setdefault("baseline", [])
+            d.setdefault("seen", [])
+            # منصة قُرئت بنجاح ولا ذكر للجهة فيها تُعدّ مقروءة: أول ذكر لاحق للجهة فيها جديد.
+            loaded = {sid for sid, _, _ in sources} | {f"agg:{u}" for u, _ in agg_texts}
+            d["sources_seen"] = sorted(sources_seen | loaded)
             if not sources:
-                if own:
-                    continue  # الموقع لا يستجيب ولا ذكر في المنصات: نبقي الحالة السابقة
                 status = d.get("status", "unknown")
-                d["last_checked"] = now
-                d["notified_status"] = status
-                print(f"· {d['name']}: لا ذكر في منصات الرصد")
-                continue
+                if not own:
+                    d["last_checked"] = now
+                    print(f"· {d['name']}: لا ذكر في منصات الرصد")
+                continue  # نبقي الحالة السابقة
+            if own and not any(sid == "own" for sid, _, _ in sources) and prev == "open":
+                continue  # تعذّر فتح موقع جهة مفتوحة: لا نغيّر حالتها بسبب عطل مؤقت
             text = " ".join(t for _, _, t in sources)
             matches, urls = [], {}
             for sid, url, t in sources:
+                fresh = sid not in sources_seen
                 for k, snip in find_matches(t):
                     key = k if sid == "own" else f"{sid}|{k}"
                     matches.append((key, snip))
                     urls[key] = url
-                    # مصدر يُفحص لأول مرة (أول تشغيل للجهة أو منصة رصد جديدة):
-                    # ما فيه أصلاً قديم، لا نبشّر به.
-                    if first_check or (sid != "own" and url in new_aggs):
-                        d.setdefault("baseline", []).append(key)
+                    if fresh:
+                        d["baseline"].append(key)
             base, seen = set(d["baseline"]), set(d.get("seen", []))
             active = [(h, t) for h, t in matches if h not in base]
             new_snips = [(h, t) for h, t in active if h not in seen]
@@ -304,7 +303,7 @@ def main() -> int:
         d["notified_status"] = status
         print(f"✓ {d['name']}: {status}")
 
-    data["aggregators_baselined"] = sorted(known_aggs | {u for u, _ in agg_texts})
+    data.pop("aggregators_baselined", None)
     data["updated_at"] = now
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return 0
