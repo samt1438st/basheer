@@ -6,3 +6,8 @@ app/ios/Pods/
 store/raw/
 store/raw2/
 **/__pycache__/
+
+# video studio: installed tools and rendered media
+video-studio/vendor/
+video-studio/projects/**/renders/
+*.mp4
