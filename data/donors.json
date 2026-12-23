@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:58:39+00:00",
+  "updated_at": "2026-12-23T18:53:15+00:00",
   "sectors": [
     {
       "id": "education",
@@ -101,7 +101,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -144,7 +144,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -184,7 +184,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -224,7 +224,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -265,7 +265,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -307,7 +307,7 @@
         "agg:https://jazeel.net.sa/grants|بدء استقبال#1"
       ],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -345,7 +345,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -392,7 +392,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown"
     },
@@ -425,7 +425,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -473,7 +473,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -553,7 +553,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -597,7 +597,7 @@
         "سجل الآن#1"
       ],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -637,7 +637,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -715,7 +715,7 @@
         "agg:https://jazeel.net.sa/grants|بدء استقبال#1"
       ],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -755,7 +755,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -795,7 +795,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -830,7 +830,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -864,7 +864,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -902,7 +902,7 @@
         "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#1"
       ],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -940,7 +940,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -980,7 +980,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -1014,7 +1014,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -1048,7 +1048,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -1084,7 +1084,7 @@
         "agg:https://rznamnukhba.org/scholarships|فتح باب التقديم#1"
       ],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -1137,7 +1137,7 @@
         "استقبال طلبات#4"
       ],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown"
     },
@@ -1178,7 +1178,7 @@
       "seen": [
         "agg:https://rznamnukhba.org/scholarships|فتح باب التقديم#1"
       ],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [
         {
           "opened": "2026-12-17T14:32:45+00:00",
@@ -1194,7 +1194,7 @@
       ],
       "notified_status": "open",
       "opened_at": "2026-12-17T14:32:45+00:00",
-      "announcement": "منح ٢٠٢٧م scholarships.free ريال 685 منتهية تعلن مؤسسة سالم بن محفوظ الأهلية عن فتح باب التقديم على المنح الدراسية لبرنامج ماجستير «قيادة المنظمات غير الربحية» scholarships.free ريال 443 منتهية انطلاق التسجيل في بوا",
+      "announcement": "منح ٢٠٢٧م scholarships.free ريال 688 منتهية تعلن مؤسسة سالم بن محفوظ الأهلية عن فتح باب التقديم على المنح الدراسية لبرنامج ماجستير «قيادة المنظمات غير الربحية» scholarships.free ريال 449 منتهية انطلاق التسجيل في بوا",
       "announcement_url": "https://rznamnukhba.org/scholarships"
     },
     {
@@ -1236,7 +1236,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00"
+      "last_checked": "2026-12-23T18:53:15+00:00"
     },
     {
       "id": "ghurus",
@@ -1270,7 +1270,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00"
+      "last_checked": "2026-12-23T18:53:15+00:00"
     },
     {
       "id": "mullahi",
@@ -1303,7 +1303,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00"
+      "last_checked": "2026-12-23T18:53:15+00:00"
     },
     {
       "id": "malwan",
@@ -1337,7 +1337,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00"
+      "last_checked": "2026-12-23T18:53:15+00:00"
     },
     {
       "id": "furayan",
@@ -1373,7 +1373,7 @@
         "agg:https://jazeel.net.sa/grants|بدء استقبال#1"
       ],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00",
+      "last_checked": "2026-12-23T18:53:15+00:00",
       "cycles": [],
       "notified_status": "unknown"
     },
@@ -1408,7 +1408,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00"
+      "last_checked": "2026-12-23T18:53:15+00:00"
     },
     {
       "id": "darwish",
@@ -1441,7 +1441,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00"
+      "last_checked": "2026-12-23T18:53:15+00:00"
     },
     {
       "id": "husaini",
@@ -1474,7 +1474,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2026-12-23T11:58:39+00:00"
+      "last_checked": "2026-12-23T18:53:15+00:00"
     },
     {
       "id": "aramco",
