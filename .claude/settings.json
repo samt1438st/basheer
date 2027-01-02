@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "earshot": { "source": { "source": "github", "repo": "Leonxlnx/earshot" } },
+    "lemolab": { "source": { "source": "github", "repo": "lemomo-ai/lemo-opuscar" } }
+  },
+  "enabledPlugins": {
+    "earshot@earshot": true,
+    "lemo-opuscar@lemolab": true
+  }
+}
