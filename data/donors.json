@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:14:51+00:00",
+  "updated_at": "2027-01-02T01:26:19+00:00",
   "sectors": [
     {
       "id": "education",
@@ -101,7 +101,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -144,7 +144,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -184,7 +184,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -224,7 +224,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -265,7 +265,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -307,7 +307,7 @@
         "agg:https://jazeel.net.sa/grants|بدء استقبال#1"
       ],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -345,7 +345,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -426,7 +426,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -474,7 +474,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -554,7 +554,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -639,7 +639,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -717,7 +717,7 @@
         "agg:https://jazeel.net.sa/grants|بدء استقبال#1"
       ],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -757,7 +757,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -797,7 +797,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -832,7 +832,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -866,7 +866,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -904,11 +904,11 @@
         "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#1"
       ],
       "seen": [
-        "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#2",
         "agg:https://rznamnukhba.org/scholarships|بدء استقبال#1",
-        "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#3"
+        "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#3",
+        "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#2"
       ],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [
         {
           "opened": "2026-12-27T18:41:51+00:00",
@@ -926,7 +926,7 @@
         "agg:https://www.jouf-majles.org.sa/news/"
       ],
       "opened_at": "2026-12-27T18:41:51+00:00",
-      "announcement": "cholarships.free ريال 1143 منتهية أعلنت مؤسسة محمد بن عبدالله الماجد الأهلية عن بدء استقبال طلبات المنح للفترة الأولى عبر بوابة \"أثر ماجد\" scholarships.free ريال 594 منتهية تعلن مؤسسة علي بن حسين بن حمران الأهلي",
+      "announcement": "cholarships.free ريال 1146 منتهية أعلنت مؤسسة محمد بن عبدالله الماجد الأهلية عن بدء استقبال طلبات المنح للفترة الأولى عبر بوابة \"أثر ماجد\" scholarships.free ريال 595 منتهية تعلن مؤسسة علي بن حسين بن حمران الأهلي",
       "announcement_url": "https://rznamnukhba.org/scholarships"
     },
     {
@@ -957,7 +957,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -997,7 +997,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -1031,7 +1031,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -1065,7 +1065,7 @@
       "status": "unknown",
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "notified_status": "unknown",
       "sources_seen": [
         "agg:https://almonasib.sa/%D8%B5%D9%81%D8%AD%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%AD%D8%A9/112",
@@ -1101,7 +1101,7 @@
         "agg:https://rznamnukhba.org/scholarships|فتح باب التقديم#1"
       ],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown",
       "sources_seen": [
@@ -1154,10 +1154,10 @@
         "استقبال طلبات#4"
       ],
       "seen": [
-        "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#1",
-        "agg:https://rznamnukhba.org/scholarships|بدء استقبال#1"
+        "agg:https://rznamnukhba.org/scholarships|بدء استقبال#1",
+        "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#1"
       ],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [
         {
           "opened": "2026-12-27T18:41:51+00:00",
@@ -1169,7 +1169,7 @@
       ],
       "notified_status": "open",
       "opened_at": "2026-12-27T18:41:51+00:00",
-      "announcement": "cholarships.free ريال 1143 منتهية أعلنت مؤسسة محمد بن عبدالله الماجد الأهلية عن بدء استقبال طلبات المنح للفترة الأولى عبر بوابة \"أثر ماجد\" scholarships.free ريال 594 منتهية تعلن مؤسسة علي بن حسين بن حمران الأهلي",
+      "announcement": "cholarships.free ريال 1146 منتهية أعلنت مؤسسة محمد بن عبدالله الماجد الأهلية عن بدء استقبال طلبات المنح للفترة الأولى عبر بوابة \"أثر ماجد\" scholarships.free ريال 595 منتهية تعلن مؤسسة علي بن حسين بن حمران الأهلي",
       "announcement_url": "https://rznamnukhba.org/scholarships"
     },
     {
@@ -1209,7 +1209,7 @@
       "seen": [
         "agg:https://rznamnukhba.org/scholarships|فتح باب التقديم#1"
       ],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [
         {
           "opened": "2026-12-17T14:32:45+00:00",
@@ -1237,7 +1237,7 @@
       ],
       "notified_status": "open",
       "opened_at": "2026-12-17T14:32:45+00:00",
-      "announcement": "منح ٢٠٢٧م scholarships.free ريال 845 منتهية تعلن مؤسسة سالم بن محفوظ الأهلية عن فتح باب التقديم على المنح الدراسية لبرنامج ماجستير «قيادة المنظمات غير الربحية» scholarships.free ريال 563 السابق 1 2 3 4 5 6 7 التالي",
+      "announcement": "منح ٢٠٢٧م scholarships.free ريال 845 منتهية تعلن مؤسسة سالم بن محفوظ الأهلية عن فتح باب التقديم على المنح الدراسية لبرنامج ماجستير «قيادة المنظمات غير الربحية» scholarships.free ريال 565 السابق 1 2 3 4 5 6 7 التالي",
       "announcement_url": "https://rznamnukhba.org/scholarships"
     },
     {
@@ -1279,7 +1279,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00"
+      "last_checked": "2027-01-02T01:26:19+00:00"
     },
     {
       "id": "ghurus",
@@ -1313,7 +1313,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00"
+      "last_checked": "2027-01-02T01:26:19+00:00"
     },
     {
       "id": "mullahi",
@@ -1346,7 +1346,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00"
+      "last_checked": "2027-01-02T01:26:19+00:00"
     },
     {
       "id": "malwan",
@@ -1380,14 +1380,14 @@
       ],
       "baseline": [],
       "seen": [
-        "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#1",
+        "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#3",
         "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#2",
         "agg:https://rznamnukhba.org/scholarships|بدء استقبال#1",
         "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#4",
-        "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#3"
+        "agg:https://rznamnukhba.org/scholarships|استقبال طلبات#1"
       ],
-      "last_checked": "2027-01-01T20:14:51+00:00",
-      "announcement": "دء استقبال طلبات المنح للفترة الأولى عبر بوابة \"أثر ماجد\" scholarships.free ريال 594 منتهية تعلن مؤسسة علي بن حسين بن حمران الأهلية موعد",
+      "last_checked": "2027-01-02T01:26:19+00:00",
+      "announcement": "دء استقبال طلبات المنح للفترة الأولى عبر بوابة \"أثر ماجد\" scholarships.free ريال 595 منتهية تعلن مؤسسة علي بن حسين بن حمران الأهلية موعد",
       "announcement_url": "https://rznamnukhba.org/scholarships",
       "cycles": [
         {
@@ -1431,7 +1431,7 @@
         "agg:https://jazeel.net.sa/grants|بدء استقبال#1"
       ],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00",
+      "last_checked": "2027-01-02T01:26:19+00:00",
       "cycles": [],
       "notified_status": "unknown"
     },
@@ -1466,7 +1466,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00"
+      "last_checked": "2027-01-02T01:26:19+00:00"
     },
     {
       "id": "darwish",
@@ -1499,7 +1499,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00"
+      "last_checked": "2027-01-02T01:26:19+00:00"
     },
     {
       "id": "husaini",
@@ -1532,7 +1532,7 @@
       ],
       "baseline": [],
       "seen": [],
-      "last_checked": "2027-01-01T20:14:51+00:00"
+      "last_checked": "2027-01-02T01:26:19+00:00"
     },
     {
       "id": "aramco",
